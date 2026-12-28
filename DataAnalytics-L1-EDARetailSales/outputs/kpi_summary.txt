@@ -1,0 +1,10 @@
+Source file: retail_sales_cleaned.csv
+Rows: 1000 | Columns: 14
+Missing values: 0
+Duplicate rows: 0
+Quantity * Price mismatches: 0
+Date range: 2023-01-01 to 2024-01-01
+Total Revenue (All): 456,000
+Total Quantity Sold: 2,514
+Average Order Value (Mean): 456.00
+Median Order Value: 135.00

@@ -1,0 +1,13 @@
+=== Retail Sales Data Cleaning & Validation Report ===
+Input file: retail_sales_dataset.csv (1000 rows x 9 cols)
+Output file: retail_sales_cleaned.csv (1000 rows x 14 cols)
+Whitespace trimmed values: 0
+Missing values found: 0
+Duplicate rows removed: 0
+Duplicate Transaction IDs: 0
+Quantity * Price != Total Amount mismatches: 0
+Non-positive numeric checks: {'Age': 0, 'Quantity': 0, 'Price per Unit': 0, 'Total Amount': 0}
+Date range: 2023-01-01 to 2024-01-01
+Rows in 2023: 998 | Rows in 2024: 2
+Gender values: ['Female', 'Male']
+Product Categories: ['Beauty', 'Clothing', 'Electronics']
