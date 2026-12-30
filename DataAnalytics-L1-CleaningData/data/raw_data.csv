@@ -1,0 +1,13 @@
+id,name,city,age,salary,join_date
+101,  Rahul Sharma ,delhi,25.0,50000.0,2023-01-15
+102,Priya Verma,Mumbai ,30.0,62000.0,2022/05/20
+103,,BANGALORE,,58000.0,invalid_date
+104,amit kumar,delhi,22.0,,2024-03-10
+105,Sneha Patel  ,mumbai,28.0,75000.0,2021-11-01
+106,Vikram Singh,Kolkata,-5.0,48000.0,2023-07-22
+107,Neha Gupta,  chennai,35.0,0.0,
+108,,Bangalore,29.0,69000.0,2022-09-14
+109,Rohan Das,KOLKATA,250.0,52000.0,2024-01-05
+110,Anjali Mehta,Delhi ,27.0,,2023-06-30
+102,Priya Verma,Mumbai ,30.0,62000.0,2022/05/20
+105,Sneha Patel  ,mumbai,28.0,75000.0,2021-11-01

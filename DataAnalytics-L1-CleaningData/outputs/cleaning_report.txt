@@ -1,0 +1,21 @@
+DATA CLEANING REPORT
+====================
+Original Rows: 12
+Duplicate Rows Removed: 2
+Final Cleaned Rows: 10
+
+Missing Values Before Cleaning:
+id           0
+name         2
+city         0
+age          1
+salary       2
+join_date    1
+
+Missing Values After Cleaning:
+id           0
+name         0
+city         0
+age          0
+salary       0
+join_date    0
