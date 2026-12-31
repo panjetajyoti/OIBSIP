@@ -1,0 +1,43 @@
+SENTIMENT ANALYSIS REPORT
+==================================================
+Total Cleaned Samples: 31928
+Train Size: 25542 | Test Size: 6386
+
+Class Distribution:
+sentiment_label
+Positive    29688
+Negative     2240
+
+--- Multinomial Naive Bayes ---
+Accuracy: 0.9518 | Precision: 0.9494 | Recall: 0.9518 | Weighted F1: 0.9418
+              precision    recall  f1-score   support
+
+           0       0.95      1.00      0.97      5938
+           1       0.90      0.35      0.51       448
+
+    accuracy                           0.95      6386
+   macro avg       0.93      0.67      0.74      6386
+weighted avg       0.95      0.95      0.94      6386
+
+
+--- Logistic Regression ---
+Accuracy: 0.9132 | Precision: 0.9464 | Recall: 0.9132 | Weighted F1: 0.9249
+              precision    recall  f1-score   support
+
+           0       0.98      0.92      0.95      5938
+           1       0.44      0.81      0.57       448
+
+    accuracy                           0.91      6386
+   macro avg       0.71      0.87      0.76      6386
+weighted avg       0.95      0.91      0.92      6386
+
+
+--- Error Analysis: 5 Misclassified Examples (Multinomial Naive Bayes) ---
+1. Actual: 1 | Predicted: 0 | Text: the scars left by us waime camps  mt @user   
+2. Actual: 1 | Predicted: 0 | Text: @user @user ð it's there, it's @user ðalthough i'm told that andrew jackson was  and #cantankerous also
+3. Actual: 1 | Predicted: 0 | Text: @user @user of course, a person would have to be open to educating self about systemic /how they can be .
+4. Actual: 1 | Predicted: 0 | Text:  porn video smoking porn fetish
+5. Actual: 1 | Predicted: 0 | Text: what if rapists got the same advice women do?   #rapeculture
+
+--- Conclusion ---
+Best performing model based on weighted F1-score is Multinomial Naive Bayes (F1 = 0.9418).
