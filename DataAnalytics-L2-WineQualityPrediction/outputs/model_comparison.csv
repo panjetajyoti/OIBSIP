@@ -1,0 +1,4 @@
+Model,Accuracy
+RandomForest,0.8344
+SGD,0.7781
+SVC,0.7094
