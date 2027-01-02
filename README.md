@@ -1,43 +1,40 @@
-# Wine Quality Prediction (OIBSIP - Level 2, Task 2)
+# Oasis Infobyte — Data Analytics Internship (OIBSIP)
 
-## Objective
-Train and compare multiple classification models (`RandomForestClassifier`, `SGDClassifier`, and `SVC`) to predict red wine quality based on physicochemical properties from the UCI Wine Quality dataset.
+This repository contains all projects completed as part of the **Oasis Infobyte (OIBSIP)** Data Analytics internship track.
 
-## Folder Structure
-```text
-DataAnalytics-L2-WineQualityPrediction/
-├── data/
-│   ├── download_data.py
-│   └── wine_quality.csv
-├── outputs/
-│   ├── 01_quality_distribution.png
-│   ├── 02_correlation_heatmap.png
-│   ├── 03_confusion_matrices.png
-│   ├── 04_rf_feature_importance.png
-│   ├── model_comparison.csv
-│   └── rf_feature_importance.csv
-├── src/
-│   └── main.py
-└── README.md
-```
+## Repository Progress
+
+### Level 1
+| Task | Project Name | Folder | Status |
+| :--- | :--- | :--- | :--- |
+| Task 1 | EDA on Retail Sales Data | `DataAnalytics-L1-EDARetailSales/` | Completed |
+| Task 2 | Customer Segmentation Analysis | `DataAnalytics-L1-CustomerSegmentation/` | Completed |
+| Task 3 | Cleaning Data | `DataAnalytics-L1-CleaningData/` | Completed |
+| Task 4 | Sentiment Analysis | `DataAnalytics-L1-SentimentAnalysis/` | Completed |
+
+### Level 2
+| Task | Project Name | Folder | Status |
+| :--- | :--- | :--- | :--- |
+| Task 1 | Predicting House Prices with Linear Regression | `DataAnalytics-L2-HousePricePrediction/` | Completed |
+| Task 2 | Wine Quality Prediction | `DataAnalytics-L2-WineQualityPrediction/` | Completed |
+| Task 3 | Fraud Detection | `DataAnalytics-L2-FraudDetection/` | Pending |
+| Task 4 | Unveiling the Android App Market | `DataAnalytics-L2-AndroidAppMarket/` | Pending |
+| Task 5 | Autocomplete and Autocorrect Data Analytics | `DataAnalytics-L2-AutocompleteAutocorrect/` | Pending |
 
 ## Tech Stack
-- Python, Pandas, NumPy
-- Scikit-learn (`RandomForestClassifier`, `SGDClassifier`, `SVC`, `StandardScaler`, `Pipeline`)
-- Matplotlib, Seaborn
+- **Language:** Python
+- **Data Manipulation & Analysis:** Pandas, NumPy
+- **Machine Learning & NLP:** Scikit-learn, NLTK / TextBlob
+- **Visualization:** Matplotlib, Seaborn
 
-## Methodology
-- Inspected original quality scores and addressed class imbalance using `class_weight="balanced"` and stratified 80/20 train/test split.
-- Binned quality scores into 3 classes: `low` (≤ 4), `medium` (5–6), and `high` (≥ 7).
-- Scaled features via `StandardScaler` inside scikit-learn pipelines for SGD and SVC.
+## How to Run Any Project
+Navigate into the specific task folder, install required dependencies, download the dataset, and run the main script:
 
-## How to Run
 ```bash
+cd <Task-Folder-Name>
 python data/download_data.py
 python src/main.py
 ```
 
-## Key Outputs
-- **EDA**: Quality score distribution (`01_quality_distribution.png`) and chemical feature correlation heatmap (`02_correlation_heatmap.png`).
-- **Model Evaluation**: Side-by-side confusion matrices (`03_confusion_matrices.png`) and accuracy comparison table (`model_comparison.csv`).
-- **Feature Importance**: Random Forest feature importance chart (`04_rf_feature_importance.png`) and values (`rf_feature_importance.csv`).
+## Author
+- **Jyoti** — [GitHub (@panjetajyoti)](https://github.com/panjetajyoti)
